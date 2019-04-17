@@ -1,2 +1,2 @@
-- Weather Prediction
+- API
   - [Obtener predicción por día](weather_predictions_day)
