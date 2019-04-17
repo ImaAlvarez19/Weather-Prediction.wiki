@@ -1,2 +1,2 @@
 - Weather Prediction
-  - [Obtener predicción por día]()
+  - [Obtener predicción por día](weather_predictions_day)
