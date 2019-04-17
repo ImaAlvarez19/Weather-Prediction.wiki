@@ -1,4 +1,3 @@
-# Weather-Prediction
 
 ## Problemática
 En una galaxia existen tres civilizaciones en sus respectivos planetas: Vulcanos, Ferengis y Betasoides.
